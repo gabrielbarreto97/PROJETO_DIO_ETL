@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Naruto",
+    "news": [
+      {
+        "description": "Assim como treinar leva tempo, investimentos são sementes para o futuro. Cultive-os hoje!"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hinata",
+    "news": [
+      {
+        "description": "Hinata, invista no seu futuro! Pequenos passos hoje garantem grandes conquistas amanhã."
+      }
+    ]
+  }
+]
